@@ -1,7 +1,0 @@
-{
- "version": "4.0.15",
- "date": "2026-12-25",
- "notes": "TEST release (only for the update test on nick's PC).",
- "url": "https://raw.githubusercontent.com/planetctc/qrinspect-updates/main/test/QRInspect-Server-Setup-4.0.15.exe",
- "sha256": "38916f27dac6c0b0ba671995143064b20d82a5768ea3eccdb54261e95e37ffea"
-}
