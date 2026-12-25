@@ -1,7 +1,7 @@
 {
- "version": "4.0.13",
+ "version": "4.0.14",
  "date": "2026-12-25",
- "notes": "Build information is now signed by the developer. No change to daily use.",
- "url": "https://raw.githubusercontent.com/planetctc/qrinspect-updates/main/stable/QRInspect-Server-Setup-4.0.13.exe",
- "sha256": "636b070d78f558470eedfd9752d2584578f6344acb957bde934de7dac679d32a"
+ "notes": "Safer updates (signed update information, Windows signature check, protected update folder). Adding an NG code no longer changes older inspections. Late inspections are always mentioned in the next mail. Backup and mail fixes.",
+ "url": "https://raw.githubusercontent.com/planetctc/qrinspect-updates/main/stable/QRInspect-Server-Setup-4.0.14.exe",
+ "sha256": "004a52f334f18743d40183842455638f118ea67e1724fca7d0c7ad1bf6901e7f"
 }
