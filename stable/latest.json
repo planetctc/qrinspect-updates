@@ -1,0 +1,7 @@
+{
+ "version": "4.0.12",
+ "date": "2026-12-25",
+ "notes": "Check for update: System Admin can now download and install new versions by itself. Daily report mail says when a new version is available.",
+ "url": "https://raw.githubusercontent.com/planetctc/qrinspect-updates/main/stable/QRInspect-Server-Setup-4.0.12.exe",
+ "sha256": "b5e6545ac0d3391f1b4ef5c50c463a12ab5784dca61f61fc8e43b91a43eb534a"
+}
