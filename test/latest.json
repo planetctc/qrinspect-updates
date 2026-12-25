@@ -1,7 +1,0 @@
-{
- "version": "4.0.13",
- "date": "2026-12-25",
- "notes": "TEST build for the update test on nick's PC only. If this installs by itself and the server comes back as 4.0.13, automatic update works.",
- "url": "https://raw.githubusercontent.com/planetctc/qrinspect-updates/main/test/QRInspect-Server-Setup-4.0.13.exe",
- "sha256": "2b5539378ac89fb95679edb522c4b87ead2e0e34a333028f218d7139b4c568de"
-}
